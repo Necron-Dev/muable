@@ -9,7 +9,6 @@
     <string name="drawer_pinned">已钉选频道</string>
     <string name="drawer_header_servers">服务器</string>
     <string name="drawer_favorites">收藏</string>
-    <string name="drawer_public">公共服务器</string>
     <!-- Chat formatting -->
     <string name="chat_message_to">%1$s → %2$s</string>
     <string name="chat_message_tts_short_link">(链接到 %1$s)</string>
@@ -46,18 +45,6 @@
     <string name="server_info_max_bandwidth">最大 %.1f 千比特/秒</string>
     <string name="server_info_current_bandwidth">当前 %.1f 千比特/秒</string>
     <!-- Server matching -->
-    <string name="server_match">查找服务器</string>
-    <string name="server_match_progress">正在查找服务器…</string>
-    <string name="server_match_found">找到服务器</string>
-    <string name="server_match_not_found">无法找到服务器</string>
-    <string name="server_match_expand_country">无法在您的区域找到最佳服务器。是否在全球范围内搜索？</string>
-    <string name="server_match_info">名称：%1$s
-\n主机：%2$s:%3$d
-\n用户：%4$d / %5$d
-\n版本：%6$s
-\n区域：%7$s
-\n延迟：%8$d 毫秒</string>
-    <string name="server_match_description">Mumla 可以根据区域、版本与延迟自动为您寻找最佳的空服务器。</string>
     <!-- Common -->
     <string name="no_servers">请先点击操作栏上的“添加”按钮添加一个服务器。</string>
     <string name="server_password">密码</string>
@@ -117,11 +104,13 @@
     <string name="shareMessage">用 Mumla 加入这个 Mumble 服务器。%s</string>
     <string name="status_notify_muted_and_deafened">已关闭麦克风和扬声器。</string>
     <string name="status_notify_muted">已关闭麦克风。</string>
+    <string name="status_notify_deafened">已关闭扬声器。</string>
+    <string name="status_notify_reconnecting">连接断开，正在持续重连…</string>
+    <string name="keep_alive_idle_notify">后台保活守护运行中</string>
     <string name="close">关闭</string>
     <string name="search_name">名称</string>
     <string name="search_country">区域</string>
     <string name="information">信息</string>
-    <string name="error_fetching_servers">无法获取服务器。\n您确定已连接互联网吗？</string>
     <string name="overlay">浮窗</string>
     <string name="hint_reason">原因</string>
     <string name="action_settings">设置</string>
@@ -179,7 +168,6 @@
     <string name="orbot_not_installed">未安装 Orbot 应用。将不会使用 Tor。</string>
     <string name="orbot_tor_failed">无法连接到端口为 %d 的本地 Tor 代理服务器（SOCKS）。\n\n请确认 Orbot 已运行。</string>
     <string name="default_">默认</string>
-    <string name="donation_thanks">感谢您的无私捐赠。</string>
     <plurals name="search_channel_users">
         <item quantity="other">%d 名用户</item>
     </plurals>
@@ -189,22 +177,56 @@
     <string name="image_confirm_send">发送此图片吗？</string>
     <string name="grant_perm_notifications">请授予发送通知权限。</string>
     <string name="no_ptt_key">无按键</string>
-    <string name="app_news">新功能</string>
-    <string name="app_news_summary">查看最新更新</string>
-    <string name="app_news_footer_on_startup">您可以在关于页面再次查看这些说明。</string>
-    <string name="app_news_items_v3_7_0">• 我们为 Mumla 适配 Android 15 和 16（API 35 和 36）做了大量工作。\n
-• 为此，现在最低版本要求更改为 Android 5.0（API 21）。\n
-• 主题功能已更新，支持系统明亮/黑暗模式。\n
-• 设置界面已适配新 API。\n
-• 添加了应用内语言偏好设置。\n</string>
-    <string name="donate_dialog_title_goog">喜欢 Mumla？</string>
-    <string name="donate_dialog_message_goog">感谢您使用 Mumla！请考虑进行小额捐款以帮助维持 Mumla 的运营——并且移除这条消息。</string>
-    <string name="donate_dialog_positivebutton_goog">支持 Mumla</string>
-    <string name="donate_dialog_negativebutton_goog">稍后</string>
-    <string name="donate_purchase_pending_goog">您的捐赠正在处理中，可能会在重启后生效。非常感谢！</string>
-    <string name="donate_thanks_goog">感谢您的支持！</string>
-    <string name="donate_foss">捐赠</string>
-    <string name="app_news_items_v3_7_1">• 这个小版本主要是翻译更新，感谢所有翻译者！\n</string>
-    <string name="app_news_items_v3_7_2">• 修复在启动时可能的崩溃。\n • 添加一些翻译，感谢所有翻译者！\n</string>
-    <string name="app_news_items_v3_7_3">• 使按键发言触发角在 Android 12 和更高版本，以及暗黑和明亮背景上可见\n • 使返回按钮在 Android 16+ 上再次询问是否从服务器断开连接\n</string>
+
+    <!-- HarmonyOS UI additions -->
+    <string name="empty_pinned_channels">暂无已钉选频道，长按频道即可钉选。</string>
+    <string name="empty_channel_tree">没有匹配的频道或用户。</string>
+    <string name="empty_chat_hint">暂无聊天消息，发送一条消息开始交流。</string>
+    <string name="empty_access_tokens">当前服务器暂无访问令牌。</string>
+
+    <!-- Keep-alive settings -->
+    <string name="keep_alive">后台保活</string>
+    <string name="keep_alive_overview_title">后台保活状态</string>
+    <string name="keep_alive_overview_desc">已启用 %d 项保活策略，无论是否连接服务器都会持续在后台运行守护。</string>
+    <string name="keep_alive_state_active">语音保活中</string>
+    <string name="keep_alive_state_guarding">持续保活中</string>
+    <string name="keep_alive_state_standby">未开启</string>
+    <string name="keep_alive_enabled_badge">已放行</string>
+    <string name="keep_alive_disabled_badge">受限制</string>
+    <string name="keep_alive_chip_battery_on">电池无限制</string>
+    <string name="keep_alive_chip_battery_off">电池受优化</string>
+    <string name="keep_alive_chip_silent_audio">空白音频</string>
+    <string name="keep_alive_chip_wakelock">唤醒锁</string>
+    <string name="keep_alive_chip_shizuku">Shizuku</string>
+    <string name="keep_alive_chip_root">Root OOM</string>
+    <string name="keep_alive_refresh_and_apply">刷新状态并立即应用策略</string>
+    <string name="keep_alive_section_basic">基础与系统保活</string>
+    <string name="keep_alive_section_basic_footer">已启用的保活守护无论是否连接服务器均持续运行，并在断线时配合网络监听无限自动重连。</string>
+    <string name="keep_alive_battery_opt">忽略电池优化</string>
+    <string name="keep_alive_battery_opt_sum">申请系统电池优化白名单，减少息屏冻结与后台杀进程。</string>
+    <string name="keep_alive_silent_audio">播放空白音频保活</string>
+    <string name="keep_alive_silent_audio_sum">持续输出极微弱不可闻的 20Hz 非零音频流（零音量），无论是否连接服务器都保持音频会话活跃。</string>
+    <string name="keep_alive_wakelock">CPU 与 Wi-Fi 唤醒锁</string>
+    <string name="keep_alive_wakelock_sum">持续持有 Partial WakeLock 与低延迟 Wi-Fi 锁，确保息屏与网络波动时保活及重连响应。</string>
+    <string name="keep_alive_exclude_recents">从最近任务中隐藏</string>
+    <string name="keep_alive_exclude_recents_sum">在系统多任务列表中隐藏 Muable 卡片，防止误滑一键清理。</string>
+    <string name="keep_alive_section_privileged">高级权限保活（Shizuku / Root）</string>
+    <string name="keep_alive_section_privileged_footer">自动加入 Doze 电池白名单、放行后台 AppOps 与 active 待机分组；Root 模式额外维护进程 oom_score_adj 优先级。</string>
+    <string name="keep_alive_shizuku">Shizuku 保活</string>
+    <string name="keep_alive_shizuku_sum">免 Root 通过 Shizuku UserService 配置 Doze 白名单与后台权限。</string>
+    <string name="keep_alive_shizuku_status_not_installed">状态：未检测到 Shizuku</string>
+    <string name="keep_alive_shizuku_status_not_running">状态：Shizuku 服务未启动</string>
+    <string name="keep_alive_shizuku_status_perm_required">状态：等待 Shizuku 授权</string>
+    <string name="keep_alive_shizuku_status_ready">状态：Shizuku 已就绪</string>
+    <string name="keep_alive_shizuku_status_ready_detail">状态：已授权（%s）</string>
+    <string name="keep_alive_request_shizuku_perm">请求 Shizuku 授权</string>
+    <string name="keep_alive_apply_shizuku_now">立即通过 Shizuku 应用策略</string>
+    <string name="keep_alive_root">Root 保活</string>
+    <string name="keep_alive_root_sum">使用 su 配置后台白名单与 AppOps，并持续维持 OOM 权重为 -900。</string>
+    <string name="keep_alive_root_status_unknown">状态：待检测（发现 su）</string>
+    <string name="keep_alive_root_status_granted">状态：已获取 Root 权限</string>
+    <string name="keep_alive_root_status_granted_detail">状态：已授权（%s）</string>
+    <string name="keep_alive_root_status_denied">状态：Root 拒绝或执行失败</string>
+    <string name="keep_alive_root_status_unavailable">状态：未检测到 su</string>
+    <string name="keep_alive_apply_root_now">检测并应用 Root 保活</string>
 </resources>

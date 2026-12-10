@@ -6,7 +6,6 @@
     <plurals name="search_channel_users">
         <item quantity="other">%d ชื่อผู้ใช้</item>
     </plurals>
-    <string name="donation_thanks">ขอบคุณที่บริจาค.</string>
     <string name="default_">ค่าปกติ</string>
     <string name="orbot_tor_failed">ไม่สามารถเชื่อมต่อ local Tor proxy on port %d (SOCKS).
 \n
@@ -68,8 +67,6 @@
     <string name="action_settings">ตั้งค่า</string>
     <string name="hint_reason">เหตุผล</string>
     <string name="overlay">โอเวอร์เลย์</string>
-    <string name="error_fetching_servers">ไม่สามารถดึงข้อมูลเซิฟเวอร์.
-\nเชื่อมต่ออินเตอร์เน็ตแล้วหรือยัง\?</string>
     <string name="information">ข้อมูล</string>
     <string name="search_country">ประเทศ</string>
     <string name="search_name">ชื่อ</string>
@@ -132,18 +129,6 @@
     <string name="server_username">ชื่อผู้ใช้</string>
     <string name="server_password">รหัสผ่าน</string>
     <string name="no_servers">กด \"Add\" จาก action bar เพื่อเพิ่มเซิฟเวอร์ก่อน</string>
-    <string name="server_match_description">Mumla สามารถค้นหาเซิร์ฟเวอร์ที่ว่างให้คุณโดยอัตโนมัติ, ปรับแต่งตำแหน่ง, เวอร์ชัน, และเวลาในการตอบสนอง</string>
-    <string name="server_match_info">ชื่อ: %1$s
-\nที่อยู่: %2$s:%3$d
-\nผู้ใช้: %4$d / %5$d
-\nเวอร์ชั่: %6$s
-\nประเทศ: %7$s
-\nหน่วง: %8$d ms</string>
-    <string name="server_match_expand_country">ไม่พบเซิฟเวอร์ในประเทศ. ลองค้นหาทั่วโลก\?</string>
-    <string name="server_match_not_found">ไม่พบเซิฟเวอร์</string>
-    <string name="server_match_found">เซิฟเวอร์ที่พบ</string>
-    <string name="server_match_progress">กำลังค้นหาเซิฟเวอร์…</string>
-    <string name="server_match">ค้นหาเซิฟเวอร์</string>
     <string name="server_info_current_bandwidth">ปัจจุบัน %.1f กิโลบิต/วินาที</string>
     <string name="server_info_max_bandwidth">ขีดจำกัด %.1f กิโลบิต/วินาที</string>
     <string name="server_info_codec">การเข้ารหัส: %s</string>
@@ -174,7 +159,6 @@
     <string name="user_menu_kick">เตะ</string>
     <string name="chat_message_tts_short_link">(ลิงค์ถึง %1$s)</string>
     <string name="chat_message_to">%1$s → %2$s</string>
-    <string name="drawer_public">เซิฟเวอร์สาธารณะ</string>
     <string name="drawer_favorites">รายการโปรด</string>
     <string name="drawer_header_servers">เซิฟเวอร์</string>
     <string name="drawer_pinned">แชนเนลที่ปักไว้</string>
@@ -186,18 +170,4 @@
     <string name="no_ptt_key">คีย์ว่าง</string>
     <string name="grant_perm_notifications">โปรดอนุญาตให้เราส่งการแจ้งเตือน.</string>
     <string name="image_confirm_send">ส่งภาพนี้ไหม?</string>
-    <string name="app_news">มีอะไรใหม่บ้าง</string>
-    <string name="app_news_summary">ดูข้อมูลอัปเดตล่าสุด</string>
-    <string name="app_news_footer_on_startup">สามารถดูข่าวเหล่านี้ซ้ำได้อีกครั้งจากหน้า \"เกี่ยวกับเรา\".</string>
-    <string name="app_news_items_v3_7_1">• อัปเดตเล็กน้อย ส่วนใหญ่เป็นการปรับปรุงคำแปล ขอขอบคุณนักแปลทุกท่าน!\n</string>
-    <string name="donate_dialog_message_goog">ขอบคุณที่ใช้ Mumla! พิจารณาบริจาคเล็กน้อยเพื่อช่วยให้ Mumla ยังคงอยู่ต่อไปและเพื่อลบข้อความนี้</string>
-    <string name="donate_dialog_positivebutton_goog">สนับสนุน Mumla</string>
-    <string name="donate_dialog_negativebutton_goog">ภายหลัง</string>
-    <string name="donate_purchase_pending_goog">การบริจาคของคุณอยู่ในสถานะรอการดำเนินการ และอาจพร้อมใช้งานเมื่อมีการรีสตาร์ทครั้งต่อไป ขอบคุณ!</string>
-    <string name="donate_thanks_goog">ขอบคุณสำหรับการสนับสนุนของคุณ!</string>
-    <string name="donate_foss">บริจาค</string>
-    <string name="donate_dialog_title_goog">มีความสุขกับ Mumla?</string>
-    <string name="app_news_items_v3_7_0">• มีการปรับปรุงแอป Mumla สำหรับ Android 15 และ 16 (API 35 และ 36).\n• ด้วยเหตุนี้ จึงจำเป็นต้องใช้ Android 5.0 (API 21) หรือเวอร์ชันที่ใหม่กว่า.\n• ปรับปรุงธีมให้รองรับโหมดสว่าง/มืดของระบบ.\n• หน้าจอการตั้งค่าต้องปรับให้เข้ากับ API เวอร์ชันใหม่กว่า.\n• เพิ่มการตั้งค่าภาษาภายในแอป.\n</string>
-    <string name="app_news_items_v3_7_2">• แก้ไขปัญหาที่อาจทำให้โปรแกรมหยุดทำงานขณะเริ่มต้นระบบ.\n• เพิ่มคำแปลบางส่วน, ขอขอบคุณนักแปลทุกท่าน!\n</string>
-    <string name="app_news_items_v3_7_3">• ทำให้ปุ่ม PTT (ปุ่มลัดสำหรับใช้งานปุ่ม PTT) ปรากฏให้เห็นบน Android 12 และเวอร์ชันที่ใหม่กว่า รวมถึงบนพื้นหลังสีเข้มและสีอ่อนด้วย.\n• ทำให้ปุ่มย้อนกลับถามก่อนตัดการเชื่อมต่อจากเซิร์ฟเวอร์อีกครั้งบน Android 16 ขึ้นไป.\n</string>
 </resources>

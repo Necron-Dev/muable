@@ -3,8 +3,8 @@
 
     <application>
         <provider
-            android:name="se.lublin.mumla.channel.ChannelSearchProvider"
-            android:authorities="se.lublin.mumla.channel.ChannelSearchProvider"
+            android:name="moe.nec.muable.channel.ChannelSearchProvider"
+            android:authorities="moe.nec.muable.channel.ChannelSearchProvider"
             android:exported="false" />
     </application>
 

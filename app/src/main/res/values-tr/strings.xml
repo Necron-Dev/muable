@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="drawer_public">Genel Sunucular</string>
     <string name="drawer_favorites">Sık Kullanılanlar</string>
     <string name="drawer_header_servers">Sunucular</string>
     <string name="drawer_server">Tüm Kanallar</string>
@@ -16,7 +15,6 @@
         <item quantity="one">%d kullanıcı</item>
         <item quantity="other">%d kullanıcı</item>
     </plurals>
-    <string name="donation_thanks">Bağış için teşekkürler.</string>
     <string name="default_">Öntanımlı</string>
     <string name="orbot_tor_failed">%d bağlantı noktasındaki yerel Tor vekil sunucusuna (SOCKS) bağlanılamadı.
 \n
@@ -90,8 +88,6 @@
     <string name="reconnect">Yeniden Bağlan</string>
     <string name="action_settings">Ayarlar</string>
     <string name="hint_reason">Neden</string>
-    <string name="error_fetching_servers">Sunucular alınamadı.
-\nİnternete bağlı mısınız\?</string>
     <string name="information">Bilgi</string>
     <string name="search_country">Ülke</string>
     <string name="search_name">Ad</string>
@@ -153,20 +149,8 @@
     <string name="server_username">Kullanıcı Adı</string>
     <string name="server_password">Parola</string>
     <string name="no_servers">Önce bir sunucu eklemek için eylem çubuğundan \'Ekle\' düğmesine basın.</string>
-    <string name="server_match_description">Mumla konuma, sürüme ve gecikmeye göre sizin için en iyi boş sunucuyu otomatik olarak bulabilir.</string>
     <string name="chat_message_tts_short_link">(%1$s için bağlantı)</string>
     <string name="perm_denied">İzin reddedildi.</string>
-    <string name="server_match_info">Ad: %1$s
-\nAna Makine: %2$s:%3$d
-\nKullanıcılar: %4$d / %5$d
-\nSürüm: %6$s
-\nÜlke: %7$s
-\nGecikme: %8$d ms</string>
-    <string name="server_match_expand_country">Ülkenizde uygun bir sunucu bulunamadı. Dünya genelinde aransın mı\?</string>
-    <string name="server_match_not_found">Sunucu bulunamadı</string>
-    <string name="server_match_found">Sunucu bulundu</string>
-    <string name="server_match_progress">Sunucu bulunuyor…</string>
-    <string name="server_match">Sunucu Bul</string>
     <string name="server_info_current_bandwidth">Şu anda %.1f kbit/s</string>
     <string name="server_info_max_bandwidth">En fazla %.1f kbit/s</string>
     <string name="server_info_codec">Codec: %s</string>
@@ -201,22 +185,4 @@
     <string name="image_confirm_send">Bu resim gönderilsin mi\?</string>
     <string name="grant_perm_notifications">Lütfen bildirim gönderme izni verin.</string>
     <string name="no_ptt_key">Tuş Yok</string>
-    <string name="app_news">Yenilikler</string>
-    <string name="app_news_summary">En son güncellemeleri görüntüle</string>
-    <string name="app_news_footer_on_startup">Bu haberler Hakkında sayfasından tekrar görüntülenebilir.</string>
-    <string name="app_news_items_v3_7_0">• Mumla\'yı Android 15 ve 16 (API 35 ve 36) için güncellemek için çok çalışıldı.\n
-• Sonuç olarak, artık Android 5.0 (API 21) veya üstü sürümler gereklidir.\n
-• Tema, sistemin açık/koyu modlarını destekleyecek şekilde yenilendi.\n
-• Ayarlar ekranının yeni API\'lere uyarlanması gerekiyordu.\n
-• Uygulama içi dil tercihi eklendi.\n</string>
-    <string name="donate_dialog_title_goog">Mumla\'yı beğendiniz mi?</string>
-    <string name="donate_dialog_message_goog">Mumla\'yı kullandığınız için teşekkür ederiz! Mumla\'nın devamlılığı ve bu mesajın kaldırılması için lütfen küçük bir bağış yapmayı düşünün.</string>
-    <string name="donate_dialog_positivebutton_goog">Mumla\'yı destekleyin</string>
-    <string name="donate_dialog_negativebutton_goog">Daha sonra</string>
-    <string name="donate_purchase_pending_goog">Bağışınız beklemede ve daha sonra yeniden başlatıldığında hazır olabilir. Teşekkür ederiz!</string>
-    <string name="donate_thanks_goog">Desteğiniz için teşekkür ederiz!</string>
-    <string name="donate_foss">Bağış yap</string>
-    <string name="app_news_items_v3_7_1">• Çoğunlukla çeviri güncellemeleri içeren küçük bir sürüm, tüm çevirmenlere teşekkürler!\n</string>
-    <string name="app_news_items_v3_7_2">• Başlangıçta meydana gelebilecek çökme sorunu giderildi.\n • Bazı çeviriler eklendi, tüm çevirmenlere teşekkürler!\n</string>
-    <string name="app_news_items_v3_7_3">• Android 12 ve sonraki sürümlerde, ayrıca koyu ve açık arka planlarda PTT kısayol köşesi görünür hale getirildi\n • Android 16 ve sonraki sürümlerde, Geri düğmesine basıldığında sunucuyla bağlantının kesilip kesilmeyeceği sorulur hale getirildi\n</string>
 </resources>

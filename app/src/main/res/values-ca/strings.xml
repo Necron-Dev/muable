@@ -44,11 +44,6 @@
     <string name="server_label">Etiqueta</string>
     <string name="server_host">Adreça</string>
     <string name="server_username">Nom d\'usuari</string>
-    <string name="server_match_description">El Mumla pot cercar automàticament un servidor buit, optimitzant ubicació, versió i latència.</string>
-    <string name="server_match_expand_country">No s\'ha pogut trobar cap servidor òptim al vostre país. Busquem arreu del món\?</string>
-    <string name="server_match_not_found">No s\'ha trobat el servidor</string>
-    <string name="server_match_found">S\'ha trobat el servidor</string>
-    <string name="server_match">Cerca un servidor</string>
     <string name="server_info_current_bandwidth">Actual %.1f kbit/s</string>
     <string name="server_info_max_bandwidth">Màxim %.1f kbit/s</string>
     <string name="server_info_host">Amfitrió remot %1$s (port %2$d)</string>
@@ -64,7 +59,6 @@
     <string name="user_menu_move">Mou</string>
     <string name="user_menu_mute">Silencia</string>
     <string name="user_menu_kick">Expulsa</string>
-    <string name="drawer_public">Servidors públics</string>
     <string name="drawer_favorites">Preferits</string>
     <string name="drawer_header_servers">Servidors</string>
     <string name="drawer_pinned">Canals fixats</string>
@@ -78,13 +72,6 @@
     <string name="server_port">Port</string>
     <string name="server_password">Contrasenya</string>
     <string name="no_servers">Premeu «Afegeix» des de la barra d\'acció per afegir un servidor per començar.</string>
-    <string name="server_match_info">Nom: %1$s
-\nAmfitrió: %2$s:%3$d
-\nUsuaris: %4$d / %5$d
-\nVersió: %6$s
-\nPaís: %7$s
-\nLatència: %8$d ms</string>
-    <string name="server_match_progress">S\'està cercant un servidor…</string>
     <string name="server_info_codec">Còdec: %s</string>
     <string name="server_info_latency">%.2f ms de latència</string>
     <string name="server_info_version">%1$s (%2$s)</string>
@@ -114,8 +101,6 @@
     <string name="confirm_delete_channel">Segur que voleu esborrar aquest canal\?</string>
     <string name="confirm_delete_server">Segur que voleu esborrar aquest servidor\?</string>
     <string name="disconnectSure">Segur que voleu desconnectar-vos de %s?</string>
-    <string name="error_fetching_servers">Error a l\'accedir al servidor.
-\nEsteu connectat a Internet\?</string>
     <string name="status_notify_muted">Silenciat.</string>
     <string name="status_notify_muted_and_deafened">Silenciat i ensordit.</string>
     <string name="shareMessage">Accediu a aquest servidor amb el Mumla. %s</string>
@@ -155,7 +140,6 @@
         <item quantity="one">%d usuari</item>
         <item quantity="other">%d usuaris</item>
     </plurals>
-    <string name="donation_thanks">Gràcies per la donació.</string>
     <string name="default_">Predeterminat</string>
     <string name="orbot_not_installed">L\'apliació Orbot no està instal·lada. No s\'usa Tor.</string>
     <string name="grant_perm_draw_over_apps">Permeteu a l\'aplicació mostrar-se per sobre d\'altres aplicacions.</string>
@@ -201,17 +185,4 @@
     <string name="image_confirm_send">Enviar aquesta imatge\?</string>
     <string name="grant_perm_notifications">Doneu permís per enviar les notificacions, si us plau.</string>
     <string name="no_ptt_key">Cap Clau</string>
-    <string name="app_news">Què hi ha de nou</string>
-    <string name="app_news_summary">Darreres actualitzacions</string>
-    <string name="app_news_footer_on_startup">Aquestes notícies es poden tornar a veure des de la pàgina Quant a.</string>
-    <string name="app_news_items_v3_7_1">• Llançament menor majoritàriament amb actualitzacions de traducció, gràcies a tots els traductors!\n</string>
-    <string name="app_news_items_v3_7_2">• Corregeix la possible caiguda a l\'inici.\n • Afegeix algunes traduccions, gràcies a tots els traductors!\n</string>
-    <string name="app_news_items_v3_7_3">• Fa visible la cantonada PTT a Android 12 i posterior, i sobre fons fosc i clar\n • Fa que el botó Torna demani desconnectar del servidor de nou a Android 16 +\n</string>
-    <string name="donate_dialog_title_goog">Gaudiu del Mumla?</string>
-    <string name="donate_dialog_message_goog">Gràcies per fer servir el Mumla! Si us plau, considereu fer una petita donació per ajudar a mantenir Mumla viu i eliminar aquest missatge.</string>
-    <string name="donate_dialog_positivebutton_goog">Suport Mumla</string>
-    <string name="donate_dialog_negativebutton_goog">Més tard</string>
-    <string name="donate_purchase_pending_goog">La vostra donació està pendent i pot estar a punt en un reinici posterior. Gràcies!</string>
-    <string name="donate_thanks_goog">Gràcies pel vostre suport!</string>
-    <string name="donate_foss">Donació</string>
 </resources>

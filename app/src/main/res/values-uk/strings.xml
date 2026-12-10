@@ -6,12 +6,10 @@
     <string name="drawer_tokens">Токени доступу</string>
     <string name="drawer_header_servers">Сервери</string>
     <string name="drawer_favorites">Обрані</string>
-    <string name="drawer_public">Публічні сервери</string>
     <string name="drawer_open">Відкрити Меню</string>
     <string name="drawer_pinned">Закріплені канали</string>
     <string name="user_menu_local_mute">Заглушити локально</string>
     <string name="user_menu_change_comment">Змінити коментар</string>
-    <string name="server_match_description">Mumla може автоматично знайти для вас порожній сервер, оптимізуючи розташування, версію та затримку.</string>
     <string name="user_menu_ignore_messages">Ігнорувати повідомлення</string>
     <string name="user_menu_view_comment">Переглянути коментар</string>
     <string name="user_menu_reset_comment">Очистити коментар</string>
@@ -43,17 +41,6 @@
     <string name="server_info_codec">Кодек: %s</string>
     <string name="server_info_max_bandwidth">Максимальнаа %.1f кбіт/с</string>
     <string name="server_info_current_bandwidth">Поточна %.1f кбіт/с</string>
-    <string name="server_match">Знайти сервер</string>
-    <string name="server_match_progress">Пошук сервера…</string>
-    <string name="server_match_found">Сервер знайдено</string>
-    <string name="server_match_not_found">Не вдалося знайти сервер</string>
-    <string name="server_match_expand_country">Не вдалося знайти оптимальні сервери у вашій країні. Шукати по всьому світу?</string>
-    <string name="server_match_info">Назва: %1$s
-\nВузол: %2$s:%3$d
-\nКористувачів: %4$d/%5$d
-\nВерсія: %6$s
-\nКраїна: %7$s
-\nЗатримка: %8$d мс</string>
     <string name="no_servers">Спочатку додайте сервер, натиснувши \'Додати\' в панелі керування.</string>
     <string name="server_host">Адреса</string>
     <string name="server_label">Позначка</string>
@@ -91,8 +78,6 @@
     <string name="search_name">Назва</string>
     <string name="search_country">Країна</string>
     <string name="information">Інформація</string>
-    <string name="error_fetching_servers">Не вдалося отримати список серверів.
-\nВи підключені до Інтернету?</string>
     <string name="overlay">Оверлей</string>
     <string name="hint_reason">Причина</string>
     <string name="action_settings">Налаштування</string>
@@ -157,7 +142,6 @@
 \n
 \nПереконайтеся, що програма Orbot запущена.</string>
     <string name="default_">За замовчуванням</string>
-    <string name="donation_thanks">Дякуємо за пожертвування.</string>
     <string name="image_confirm_send">Надіслати це зображення?</string>
     <plurals name="search_channel_users">
         <item quantity="one">%d користувач</item>
@@ -205,10 +189,4 @@
     <string name="status_notify_muted_and_deafened">Звук та мікрофон вимкнені.</string>
     <string name="status_notify_muted">Мікрофон вимкнено.</string>
     <string name="no_ptt_key">Клавішу не обрано</string>
-    <string name="app_news">Що Нового</string>
-    <string name="app_news_summary">Переглянути останні оновлення</string>
-    <string name="app_news_footer_on_startup">Ці новини можна переглянути пізніше на сторінці Про Нас.</string>
-    <string name="donate_dialog_negativebutton_goog">Потім</string>
-    <string name="donate_thanks_goog">Дякую за вашу підтримку!</string>
-    <string name="app_news_items_v3_7_1">• Невелмчкий реліз, переважно з оновленнями перекладу, дякую усім перекладачам!\n</string>
 </resources>

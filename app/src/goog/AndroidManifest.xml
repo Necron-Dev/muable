@@ -19,11 +19,10 @@
 
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <uses-permission android:name="com.android.vending.BILLING" />
     <application>
         <provider
-            android:name="se.lublin.mumla.channel.ChannelSearchProvider"
-            android:authorities="se.lublin.mumla.channel.ChannelSearchProvider"
+            android:name="moe.nec.muable.channel.ChannelSearchProvider"
+            android:authorities="moe.nec.muable.channel.ChannelSearchProvider"
             android:exported="false" />
     </application>
 

@@ -6,15 +6,7 @@
     <string name="drawer_close">Stäng byrålåda</string>
     <string name="chat_message_to">%1$s→ %2$s</string>
     <string name="user_menu_kick">Sparka ut</string>
-    <string name="drawer_public">Publika servrar</string>
     <string name="server_info_codec">Kodek: %s</string>
-    <string name="server_match_progress">Letar efter server…</string>
-    <string name="server_match_info">Namn: %1$s
-\nServer och port: %2$s:%3$d
-\nAnvändare:%4$d / %5$d
-\nVersion: %6$s
-\nLand: %7$s
-\nLatens: %8$d ms</string>
     <string name="server_username">Användarnamn</string>
     <string name="add">Lägg till</string>
     <string name="information">Information</string>
@@ -32,7 +24,6 @@
     <string name="orbot_tor_failed">Kunde inte ansluta till en lokal Tor-proxy på port %d (SOCKS).
 \n
 \nVänligen försäkra dig om att Orbot-appen körs.</string>
-    <string name="donation_thanks">Tack för donationen.</string>
     <string name="image_confirm_send">Skicka den här bilden?</string>
     <string name="drawer_favorites">Favoriter</string>
     <string name="drawer_header_servers">Servrar</string>
@@ -56,8 +47,6 @@
     <string name="server_info_protocol">Protokoll %s.</string>
     <string name="server_info_version">%1$s (%2$s)</string>
     <string name="server_info_max_bandwidth">Max %.1f kbit/s</string>
-    <string name="server_match_found">Servern hittades</string>
-    <string name="server_match_expand_country">Kunde inte hitta några optimala servrar i ditt land. Sök över hela världen?</string>
     <string name="no_servers">Tryck på \"Lägg till\" från åtgärdsfältet för att lägga till en server först.</string>
     <string name="server_password">Lösenord</string>
     <string name="server_port">Port</string>
@@ -95,7 +84,6 @@
     <string name="orbot_not_installed">Orbot-appen är inte installerad. Använder inte Tor.</string>
     <string name="default_">Standard</string>
     <string name="server_info_current_bandwidth">Nuvarande %.1f kbit/s</string>
-    <string name="server_match_description">Mumla kan automatiskt hitta en tom server, optimerad för plats, version och latens.</string>
     <string name="externalStorageUnavailable">Extern lagring otillgänglig, kan inte ladda certifikat</string>
     <string name="searchHint">Sök kanaler och användare</string>
     <string name="connectToServer">Anslut till server</string>
@@ -120,8 +108,6 @@
     <string name="audio_bandwidth">Ljudbandbredd</string>
     <string name="server_info_latency">%.2f ms latens</string>
     <string name="server_info_host">Servernamn %1$s (port %2$d)</string>
-    <string name="server_match">Hitta server</string>
-    <string name="server_match_not_found">Kunde inte hitta server</string>
     <string name="mute">Tysta</string>
     <string name="deafen">Döva</string>
     <string name="perm_denied">Åtkomst nekad.</string>
@@ -155,8 +141,6 @@
     <string name="close">Stäng</string>
     <string name="search_name">Namn</string>
     <string name="search_country">Land</string>
-    <string name="error_fetching_servers">Kan inte hämta servrar.
-\nÄr du ansluten till Internet?</string>
     <string name="overlay">Överlagring</string>
     <string name="reconnect">Återanslut</string>
     <string name="confirm_reset_comment">Är du säker på att du vill återställa kommentaren för användaren %s?</string>
@@ -201,14 +185,4 @@
         <item quantity="one">%d nytt meddelande</item>
         <item quantity="other">%d nya meddelanden</item>
     </plurals>
-    <string name="app_news">Nyheter</string>
-    <string name="app_news_summary">Visa de senaste uppdateringarna</string>
-    <string name="donate_foss">Donera</string>
-    <string name="donate_dialog_title_goog">Gillar du Mumla?</string>
-    <string name="donate_dialog_message_goog">Tack för att du använder Mumla! En liten donation kan hjälpa till att hålla Mumla levande — och tar bort detta meddelande.</string>
-    <string name="donate_dialog_positivebutton_goog">Stöd Mumla</string>
-    <string name="donate_dialog_negativebutton_goog">Senare</string>
-    <string name="donate_purchase_pending_goog">Din donation behandlas och kan vara klar vid en senare omstart. Tack!</string>
-    <string name="donate_thanks_goog">Tack för ditt stöd!</string>
-    <string name="app_news_footer_on_startup">Dessa nyheter kan ses igen på Om sidan.</string>
 </resources>

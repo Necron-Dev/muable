@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string name="drawer_header_servers">伺服器</string>
-    <string name="drawer_public">公共伺服器</string>
     <string name="drawer_not_connected">未連接</string>
     <string name="chat_message_to">%1$s → %2$s</string>
     <string name="user_menu_kick">踢出</string>
@@ -21,19 +20,9 @@
     <string name="server_password">密碼</string>
     <string name="add">新增</string>
     <string name="channel_add">新增頻道</string>
-    <string name="server_match">尋找伺服器</string>
-    <string name="server_match_progress">正在尋找伺服器…</string>
     <string name="user_menu_change_comment">變更註記</string>
     <string name="user_menu_view_comment">檢視註記</string>
     <string name="user_menu_reset_comment">重設註記</string>
-    <string name="donate_dialog_positivebutton_goog">支持 Mumla</string>
-    <string name="donate_thanks_goog">感謝你的支持！</string>
-    <string name="donate_dialog_message_goog">感謝你使用 Mumla！懇請考慮小額贊助使 Mumla 得以持續活躍並移除此訊息。</string>
-    <string name="donate_foss">贊助</string>
-    <string name="donation_thanks">感謝你的贊助。</string>
-    <string name="server_match_info">名稱: %1$s\n主機: %2$s:%3$d\n使用者數: %4$d / %5$d\n版本: %6$s\n國家: %7$s\n延遲: %8$d ms</string>
-    <string name="server_match_not_found">找不到伺服器</string>
-    <string name="server_match_found">成功尋找到伺服器</string>
     <string name="server_username">使用者名稱</string>
     <string name="server_port">連接埠</string>
     <string name="server_host">位址</string>
@@ -43,14 +32,8 @@
     <string name="disconnect">離線</string>
     <string name="save">儲存</string>
     <string name="disconnectSure">你確定要從 %s 離線嗎？</string>
-    <string name="donate_purchase_pending_goog">你的贊助尚未完成，可能在下次重啟後就緒。謝謝！</string>
-    <string name="donate_dialog_negativebutton_goog">下次再說</string>
     <string name="image_confirm_send">送出這則訊息？</string>
-    <string name="donate_dialog_title_goog">喜歡使用 Mumla 嗎？</string>
     <string name="default_">預設</string>
-    <string name="app_news_summary">檢視最近的更新內容</string>
-    <string name="app_news">最近更新</string>
-    <string name="app_news_footer_on_startup">這些訊息可以到關於頁面再次檢視。</string>
     <plurals name="notification_unread_many">
         <item quantity="other">%d 則新訊息</item>
     </plurals>
@@ -71,7 +54,6 @@
     <string name="mumlaConnecting">Mumla 正在連線中…</string>
     <string name="mumlaDisconnected">Mumla 已離線</string>
     <string name="connectionRefused">連線被拒</string>
-    <string name="error_fetching_servers">無法接通伺服器\n請確認網際網路連線是否正常？</string>
     <string name="drawer_favorites">收藏</string>
     <string name="server_info_protocol">協定版本 %s。</string>
     <string name="remove">移除</string>
@@ -83,8 +65,6 @@
     <string name="server_info_host">遠端主機 %1$s (連接埠 %2$d)</string>
     <string name="tcp_encryption_mode">使用 256 bit AES-256-SHA 加密</string>
     <string name="udp_encryption_mode">使用 128 bit OCB-AES-128 加密</string>
-    <string name="server_match_expand_country">無法在你的國家內找到最合適的伺服器。改為全球搜尋嗎？</string>
-    <string name="server_match_description">Mumla 可以自動依據所在地區、版本、延遲為你尋找最適合的空伺服器。</string>
     <string name="no_servers">請用上方工具列 \'＋\' 按鈕新增一個伺服器。</string>
     <string name="chat">聊天</string>
     <string name="addFavorite">新增收藏</string>
@@ -165,10 +145,6 @@
     <string name="grant_perm_draw_over_apps">請允許顯示於其他 app 之上的權限。</string>
     <string name="orbot_not_installed">未安裝 Orbot app。不使用 Tor。</string>
     <string name="orbot_tor_failed">無法連接本機 Tor 代理伺服器，連接埠 %d (SOCKS)\n\n請確認 Orbot app 正在執行中。</string>
-    <string name="app_news_items_v3_7_3">• 在 Android 12 及更新的版本中顯示發話按鍵熱點，以及深色和淺色背景\n • 調整 Android 16 版的返回按鍵行為，改為詢問是否自目前伺服器離線。\n</string>
-    <string name="app_news_items_v3_7_2">• 修復啟動時可能當機的問題\n • 新增部份翻譯，感謝所有譯者！\n</string>
-    <string name="app_news_items_v3_7_1">• 內容主要為翻譯更新的小版本更新，感謝所有譯者！\n</string>
-    <string name="app_news_items_v3_7_0">• 經過一番努力，我們把 Mumla 更新到支援 Android 15 和 16 (API 35 &amp; 36) 了\n • 與之相應的，現在最低系統版本為 Android 5.0 (API 21)\n • 佈景主題跟上主流以支援淺色/深色模式\n • 設定畫面配合新版 API 而有調整\n • 新增 app 內語言選擇設定\n</string>
     <string name="trust_added">憑證已新增至信任憑證存放區</string>
     <string name="trust_add_failed">憑證無法新增至信任憑證存放區。</string>
     <string name="trust_cleared">信任資料庫已清空</string>

@@ -7,7 +7,6 @@
     <string name="drawer_pinned">பின் செய்யப்பட்ட தடங்கள்</string>
     <string name="drawer_header_servers">சேவையகங்கள்</string>
     <string name="drawer_favorites">பிடித்தவைகள்</string>
-    <string name="drawer_public">பொது சேவையகங்கள்</string>
     <string name="chat_message_to">%1$s → %2$s</string>
     <string name="chat_message_tts_short_link">(%1$s உடன் இணைப்பு)</string>
     <string name="user_menu_kick">உதை</string>
@@ -38,13 +37,6 @@
     <string name="server_info_codec">குறிமறைகுறி: %s</string>
     <string name="server_info_max_bandwidth">அதிகபட்சம் %.1f கிஇருமம்/நொ</string>
     <string name="server_info_current_bandwidth">தற்போதைய %.1f கிஇருமம்/நொ</string>
-    <string name="server_match">சேவையகத்தைக் கண்டறி</string>
-    <string name="server_match_progress">சேவையகத்தைக் கண்டுபிடிப்பது…</string>
-    <string name="server_match_found">சேவையகம் காணப்பட்டது</string>
-    <string name="server_match_not_found">சேவையகத்தைக் கண்டுபிடிக்க முடியவில்லை</string>
-    <string name="server_match_expand_country">உங்கள் நாட்டில் எந்த உகந்த சேவையகங்களையும் கண்டுபிடிக்க முடியவில்லை. உலகளவில் தேடவா?</string>
-    <string name="server_match_info">பெயர்: %1$s\nபுரவலன்: %2$s: %3$d\nபயனர்கள்: %4$d / %5$d\nபதிப்பு: %6$s\nநாடு: %7$s\nதாமதம்: %8$d மிநொ</string>
-    <string name="server_match_description">மும்லா தானாகவே ஒரு வெற்று சேவையகத்தைக் கண்டுபிடித்து, இருப்பிடம், பதிப்பு மற்றும் தாமதத்தை மேம்படுத்தலாம்.</string>
     <string name="no_servers">முதலில் ஒரு சேவையகத்தைச் சேர்க்க செயல் பட்டியிலிருந்து \'சேர்\' என்பதை அழுத்தவும்.</string>
     <string name="server_password">கடவுச்சொல்</string>
     <string name="server_username">பயனர்பெயர்</string>
@@ -106,7 +98,6 @@
     <string name="search_name">பெயர்</string>
     <string name="search_country">நாடு</string>
     <string name="information">தகவல்</string>
-    <string name="error_fetching_servers">சேவையகங்களைப் பெற முடியவில்லை.\n நீங்கள் இணையத்துடன் இணைக்கப்பட்டுள்ளீர்களா?</string>
     <string name="overlay">மேலடுக்கு</string>
     <string name="hint_reason">காரணம்</string>
     <string name="action_settings">அமைப்புகள்</string>
@@ -175,7 +166,6 @@
     <string name="grant_perm_draw_over_apps">பிற பயன்பாடுகளைக் காண்பிக்க இசைவு வழங்கவும்.</string>
     <string name="orbot_not_installed">ஆர்போட் பயன்பாடு நிறுவப்படவில்லை. டோர் பயன்படுத்தவில்லை.</string>
     <string name="default_">இயல்புநிலை</string>
-    <string name="donation_thanks">நன்கொடைக்கு நன்றி.</string>
     <string name="drawer_open">அலமாரி திற</string>
     <string name="perm_denied">இசைவு மறுக்கப்பட்டது.</string>
 </resources>

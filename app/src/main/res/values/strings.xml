@@ -27,7 +27,6 @@
     <string name="drawer_pinned">Pinned Channels</string>
     <string name="drawer_header_servers">Servers</string>
     <string name="drawer_favorites">Favorites</string>
-    <string name="drawer_public">Public Servers</string>
 
     <!-- Chat formatting -->
     <string name="chat_message_to">%1$s → %2$s</string>
@@ -70,13 +69,6 @@
     <string name="server_info_current_bandwidth">Current %.1f kbit/s</string>
 
     <!-- Server matching -->
-    <string name="server_match">Find Server</string>
-    <string name="server_match_progress">Finding a server…</string>
-    <string name="server_match_found">Server found</string>
-    <string name="server_match_not_found">Couldn\'t find server</string>
-    <string name="server_match_expand_country">Couldn\'t find any optimal servers in your country. Search worldwide?</string>
-    <string name="server_match_info">Name: %1$s\nHost: %2$s:%3$d\nUsers: %4$d / %5$d\nVersion: %6$s \nCountry: %7$s \nLatency: %8$d ms</string>
-    <string name="server_match_description">Mumla can automatically find you an empty server, optimizing for location, version, and latency.</string>
 
     <!-- Common -->
     <string name="no_servers">Press \'Add\' from the action bar to add a server first.</string>
@@ -138,11 +130,13 @@
     <string name="shareMessage">Join this Mumble server with Mumla. %s</string>
     <string name="status_notify_muted_and_deafened">Muted and deafened.</string>
     <string name="status_notify_muted">Muted.</string>
+    <string name="status_notify_deafened">Deafened.</string>
+    <string name="status_notify_reconnecting">Connection lost, reconnecting automatically…</string>
+    <string name="keep_alive_idle_notify">Background keep-alive is active</string>
     <string name="close">Close</string>
     <string name="search_name">Name</string>
     <string name="search_country">Country</string>
     <string name="information">Information</string>
-    <string name="error_fetching_servers">Could not fetch servers.\nAre you connected to the Internet?</string>
     <string name="overlay">Overlay</string>
     <string name="hint_reason">Reason</string>
     <string name="action_settings">Settings</string>
@@ -201,7 +195,6 @@
     <string name="orbot_not_installed">The Orbot app is not installed. Not using Tor.</string>
     <string name="orbot_tor_failed">Could not connect to local Tor proxy on port %d (SOCKS).\n\nPlease ensure the Orbot app is running.</string>
     <string name="default_">Default</string>
-    <string name="donation_thanks">Thank you for the donation.</string>
     <string name="image_confirm_send">Send this image?</string>
 
     <plurals name="search_channel_users">
@@ -213,29 +206,59 @@
         <item quantity="other">%d new messages</item>
     </plurals>
 
-    <string name="app_news">What\'s New</string>
-    <string name="app_news_summary">View the latest updates</string>
-    <string name="app_news_footer_on_startup">These news can be viewed again from the About page.</string>
-
-    <string name="app_news_items_v3_7_0">• A lot of work was done to update Mumla for Android 15 and 16 (API 35 &amp; 36).\n
-• As a consequence Android 5.0 (API 21) or later is now required.\n
-• Theming was modernized to support system light/dark modes.\n
-• The settings screen had to be adapted to newer APIs.\n
-• Added in-app language preference.\n</string>
-    <string name="app_news_items_v3_7_1">• Minor release with mostly translation updates, thank you all translators!\n</string>
-    <string name="app_news_items_v3_7_2">• Fix potential crash on startup.\n
-• Add some translations, thank you all translators!\n</string>
-    <string name="app_news_items_v3_7_3">• Make PTT hot corner visible on Android 12 and later, and on dark and light background\n
-• Make the Back-button ask to disconnect from server again on Android 16+\n</string>
-
     <!-- Used only by flavor "goog" -->
-    <string name="donate_dialog_title_goog">Enjoying Mumla?</string>
-    <string name="donate_dialog_message_goog">Thank you for using Mumla! Please consider making a small donation to help keep Mumla alive — and to remove this message.</string>
-    <string name="donate_dialog_positivebutton_goog">Support Mumla</string>
-    <string name="donate_dialog_negativebutton_goog">Later</string>
-    <string name="donate_purchase_pending_goog">Your donation is pending and may be ready at a later restart. Thank you!</string>
-    <string name="donate_thanks_goog">Thank you for your support!</string>
 
     <!-- Used only by flavor "foss" -->
-    <string name="donate_foss">Donate</string>
+
+    <!-- HarmonyOS UI additions -->
+    <string name="empty_pinned_channels">No pinned channels yet. Long-press a channel to pin it.</string>
+    <string name="empty_channel_tree">No matching channels or users.</string>
+    <string name="empty_chat_hint">No messages yet. Say hello to the channel.</string>
+    <string name="empty_access_tokens">No access tokens saved for this server.</string>
+
+    <!-- Keep-alive settings -->
+    <string name="keep_alive">Keep Alive</string>
+    <string name="keep_alive_overview_title">Background Keep-Alive</string>
+    <string name="keep_alive_overview_desc">Active strategies: %d. Enabled guards run continuously in background regardless of connection state.</string>
+    <string name="keep_alive_state_active">Voice Active</string>
+    <string name="keep_alive_state_guarding">Guarding</string>
+    <string name="keep_alive_state_standby">Standby</string>
+    <string name="keep_alive_enabled_badge">Allowed</string>
+    <string name="keep_alive_disabled_badge">Restricted</string>
+    <string name="keep_alive_chip_battery_on">Battery Unconstrained</string>
+    <string name="keep_alive_chip_battery_off">Battery Optimized</string>
+    <string name="keep_alive_chip_silent_audio">Silent Audio</string>
+    <string name="keep_alive_chip_wakelock">WakeLock</string>
+    <string name="keep_alive_chip_shizuku">Shizuku</string>
+    <string name="keep_alive_chip_root">Root OOM</string>
+    <string name="keep_alive_refresh_and_apply">Refresh &amp; Apply Enabled Policies</string>
+    <string name="keep_alive_section_basic">Standard &amp; System</string>
+    <string name="keep_alive_section_basic_footer">Enabled keep-alive guards run continuously with foreground service protection and aggressive auto-reconnect even when disconnected.</string>
+    <string name="keep_alive_battery_opt">Ignore Battery Optimizations</string>
+    <string name="keep_alive_battery_opt_sum">Allow unrestricted background running in Android system settings.</string>
+    <string name="keep_alive_silent_audio">Silent Audio Loop</string>
+    <string name="keep_alive_silent_audio_sum">Continuously output an inaudible 20 Hz 0-volume non-zero PCM stream to prevent OEM background throttling.</string>
+    <string name="keep_alive_wakelock">CPU &amp; Wi-Fi WakeLock</string>
+    <string name="keep_alive_wakelock_sum">Hold Partial WakeLock and low-latency Wi-Fi lock continuously to keep sockets &amp; reconnect timers responsive.</string>
+    <string name="keep_alive_exclude_recents">Hide from Recents</string>
+    <string name="keep_alive_exclude_recents_sum">Exclude Muable from the recent apps switcher to prevent accidental swipe-to-kill.</string>
+    <string name="keep_alive_section_privileged">Privileged Keep-Alive (Shizuku / Root)</string>
+    <string name="keep_alive_section_privileged_footer">Whitelist Doze, grant background AppOps, set active standby bucket, and (with Root) protect /proc/pid/oom_score_adj.</string>
+    <string name="keep_alive_shizuku">Shizuku Keep-Alive</string>
+    <string name="keep_alive_shizuku_sum">Use Shizuku UserService to whitelist Doze, background AppOps, and active bucket without Root.</string>
+    <string name="keep_alive_shizuku_status_not_installed">Status: Shizuku not installed</string>
+    <string name="keep_alive_shizuku_status_not_running">Status: Shizuku service not running</string>
+    <string name="keep_alive_shizuku_status_perm_required">Status: Permission required</string>
+    <string name="keep_alive_shizuku_status_ready">Status: Shizuku ready</string>
+    <string name="keep_alive_shizuku_status_ready_detail">Status: Authorized (%s)</string>
+    <string name="keep_alive_request_shizuku_perm">Authorize Shizuku</string>
+    <string name="keep_alive_apply_shizuku_now">Apply Shizuku Policy Now</string>
+    <string name="keep_alive_root">Root Keep-Alive</string>
+    <string name="keep_alive_root_sum">Use su to set whitelist, AppOps, and continuously maintain OOM score (-900).</string>
+    <string name="keep_alive_root_status_unknown">Status: Not tested (su detected)</string>
+    <string name="keep_alive_root_status_granted">Status: Root granted</string>
+    <string name="keep_alive_root_status_granted_detail">Status: Granted (%s)</string>
+    <string name="keep_alive_root_status_denied">Status: Root denied or failed</string>
+    <string name="keep_alive_root_status_unavailable">Status: su binary not found</string>
+    <string name="keep_alive_apply_root_now">Test &amp; Apply Root Policy</string>
 </resources>

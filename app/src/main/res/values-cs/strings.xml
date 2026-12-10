@@ -5,14 +5,15 @@
     <plurals name="notification_unread_many">
         <item quantity="one">%d nová zpráva</item>
         <item quantity="few">%d nové zprávy</item>
+        <item quantity="many">%d nové zprávy</item>
         <item quantity="other">%d nových zpráv</item>
     </plurals>
     <plurals name="search_channel_users">
         <item quantity="one">%d uživatel</item>
         <item quantity="few">%d uživatelé</item>
+        <item quantity="many">%d uživatele</item>
         <item quantity="other">%d uživatelů</item>
     </plurals>
-    <string name="donation_thanks">Děkujeme vám za váš dar.</string>
     <string name="default_">Výchozí</string>
     <string name="orbot_tor_failed">Nepodařilo se připojit k místnímu Tor proxy serveru na portu %d (SOCKS).
 \n
@@ -87,8 +88,6 @@
     <string name="action_settings">Nastavení</string>
     <string name="hint_reason">Důvod</string>
     <string name="overlay">Překryv</string>
-    <string name="error_fetching_servers">Nelze načíst servery.
-\nJste připojeni k internetu\?</string>
     <string name="information">Informace</string>
     <string name="search_country">Země</string>
     <string name="search_name">Název</string>
@@ -151,18 +150,6 @@
     <string name="server_username">Uživatelské jméno</string>
     <string name="server_password">Heslo</string>
     <string name="no_servers">Stiskněte „Přidat“ v horním panelu pro přidání serveru.</string>
-    <string name="server_match_description">Mumla pro vás automaticky může najít prázdný server s optimální lokací, verzí a latencí.</string>
-    <string name="server_match_info">Jméno: %1$s
-\nHost: %2$s:%3$d
-\nUživatelé: %4$d / %5$d
-\nVerze: %6$s
-\nZemě: %7$s
-\nLatence: %8$d ms</string>
-    <string name="server_match_expand_country">Nebylo možné najít žádné optimální servery ve vaší zemi. Hledat celosvětově\?</string>
-    <string name="server_match_not_found">Server nenalezen</string>
-    <string name="server_match_found">Server nalezen</string>
-    <string name="server_match_progress">Vyhledávání serveru…</string>
-    <string name="server_match">Najít server</string>
     <string name="server_info_current_bandwidth">Aktuální %.1f kbit/s</string>
     <string name="server_info_codec">Kodek: %s</string>
     <string name="server_info_host">Vzdálený host %1$s (port %2$d)</string>
@@ -199,6 +186,5 @@
     <string name="user_menu_kick">Vyhodit</string>
     <string name="chat_message_tts_short_link">(Odkaz na %1$s)</string>
     <string name="chat_message_to">%1$s → %2$s</string>
-    <string name="drawer_public">Veřejné servery</string>
     <string name="image_confirm_send">Poslat obrázek\?</string>
 </resources>
